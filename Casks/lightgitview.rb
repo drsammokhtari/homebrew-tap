@@ -1,6 +1,6 @@
 cask "lightgitview" do
-  version "1.11.0"
-  sha256 "ad02de5606eabdc47b8af66fd9ed1121871f574306ed714f33baf70faeb70484"
+  version "1.12.0"
+  sha256 "43781d89df035fe147ce89b339f113b16fddfc955a705d3e53253b57de30840e"
 
   url "https://github.com/drsammokhtari/lightgitview/releases/download/v#{version}/LightGitView-#{version}.zip"
   name "LightGitView"
